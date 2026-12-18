@@ -1,0 +1,30 @@
+rosbag2_bagfile_information:
+  version: 5
+  storage_identifier: sqlite3
+  relative_file_paths:
+  - demonstrations_0.db3
+  duration: &id002
+    nanoseconds: 1823900000000
+  starting_time: &id001
+    nanoseconds_since_epoch: 1000000000
+  message_count: 36480
+  topics_with_message_count:
+  - topic_metadata:
+      name: /push/observation
+      type: geometry_msgs/msg/Vector3
+      serialization_format: cdr
+      offered_qos_profiles: ''
+    message_count: 18240
+  - topic_metadata:
+      name: /push/command
+      type: geometry_msgs/msg/Vector3
+      serialization_format: cdr
+      offered_qos_profiles: ''
+    message_count: 18240
+  compression_format: ''
+  compression_mode: ''
+  files:
+  - path: demonstrations_0.db3
+    starting_time: *id001
+    duration: *id002
+    message_count: 36480

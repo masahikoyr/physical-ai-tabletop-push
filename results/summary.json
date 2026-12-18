@@ -1,0 +1,24 @@
+{
+  "training_pairs": 18240,
+  "epochs": 95,
+  "conditions": {
+    "nominal": {
+      "n": 60,
+      "success": 60,
+      "median_mm": 4.99,
+      "max_mm": 4.99
+    },
+    "feedback": {
+      "n": 60,
+      "success": 59,
+      "median_mm": 4.99,
+      "max_mm": 11.4
+    },
+    "replay": {
+      "n": 60,
+      "success": 0,
+      "median_mm": 62.76,
+      "max_mm": 98.81
+    }
+  }
+}
